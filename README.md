@@ -19,4 +19,4 @@ Eliminate hostiles to earn credits and gold. Shop purchases improve health, armo
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` publishes the static game to GitHub Pages on pushes to `main`.
+To publish the static game, open **Settings → Pages** and set the source to **GitHub Actions**. Then run **Deploy static game to GitHub Pages** from the repository's Actions tab. After the first successful deployment, pushes to `main` publish updates automatically.
